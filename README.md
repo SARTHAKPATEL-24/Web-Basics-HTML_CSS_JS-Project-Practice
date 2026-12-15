@@ -13,4 +13,3 @@ A curated collection of websites, landing pages, and interactive UI components b
 • Master responsive layouts across mobile, tablet, and desktop screens
 • Write clean, reusable, and well-structured code without relying on frameworks
 • Build strong fundamentals in vanilla JavaScript interactivity
-
